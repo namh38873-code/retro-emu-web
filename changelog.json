@@ -1,5 +1,12 @@
 [
  {
+  "build": 78,
+  "v": "7.8",
+  "date": "2026-12-08",
+  "en": "Fixed the game screen being cut off at the top.",
+  "vi": "Sửa lỗi màn game bị che mất viền trên."
+ },
+ {
   "build": 77,
   "v": "7.7",
   "date": "2026-11-25",
